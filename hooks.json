@@ -1,0 +1,15 @@
+{
+  "rdk-safety": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/guard-high-risk.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

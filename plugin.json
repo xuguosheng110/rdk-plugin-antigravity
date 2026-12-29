@@ -1,0 +1,24 @@
+{
+  "name": "rdk",
+  "version": "1.0.0",
+  "description": "发现与连接 RDK，查询官方知识库，执行板端开发与 BPU 目标检测。",
+  "author": {
+    "name": "RDK Plugin Contributors"
+  },
+  "homepage": "https://github.com/xuguosheng110/rdk-plugin-antigravity",
+  "repository": "https://github.com/xuguosheng110/rdk-plugin-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "rdk",
+    "mcp",
+    "hardware",
+    "bpu"
+  ],
+  "displayName": "RDK Hardware",
+  "suggestedPrompts": [
+    "检查连接与 BPU 指标",
+    "离线运行板载目标检测",
+    "检索 RDK 开发文档"
+  ],
+  "logo": "./logo.svg"
+}
